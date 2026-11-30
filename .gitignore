@@ -4,3 +4,5 @@ node_modules/*
 .tmp
 Resources/Private/BowerComponents/*
 .idea
+.env
+.env.local

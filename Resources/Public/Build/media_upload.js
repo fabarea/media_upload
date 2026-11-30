@@ -5,11 +5,11 @@
 *
 * Version: 5.10.1
 *
-* Homepage: http://fineuploader.com
+* Homepage: https://fineuploader.com
 *
 * Repository: git://github.com/FineUploader/fine-uploader.git
 *
-* Licensed only under the MIT license (http://fineuploader.com/licensing).
+* Licensed only under the MIT license (https://fineuploader.com/licensing).
 */
 
 

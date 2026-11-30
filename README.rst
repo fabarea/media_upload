@@ -12,7 +12,7 @@ The file upload is handled by Fine Uploader which is a Javascript plugin aiming 
 The plugin relies on HTML5 technology which enables Drag & Drop from the Desktop. File transfer is achieved by Ajax if supported. If not,
 a fall back method with classical file upload is used by posting the file. (Though, the legacy approach still need to be tested more thoroughly).
 
-.. _Fine Uploader: http://fineuploader.com/
+.. _Fine Uploader: https://fineuploader.com/
 .. _TYPO3 CMS: http://typo3.org/
 
 
